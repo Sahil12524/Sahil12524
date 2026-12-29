@@ -19,7 +19,7 @@ I build, secure, and operate self-hosted Linux and cloud infrastructure — from
 I also bring a low-level **C++ / x86-64 Assembly (NASM) / x64dbg** debugging mindset that helps me diagnose systems down to root cause rather than guessing.
 
 - Open to **Junior Linux SysAdmin**, **Cloud/Infrastructure Support**, and **IT Operations** roles
-- Holding a **Diploma in Computer Engineering (74.11%)** · pursuing **B.Sc. in IT** (University of Mumbai)
+- Holding a **Diploma in Computer Engineering** · pursuing **B.Sc. in IT** (University of Mumbai)
 - Freelance IT Support Technician — root-cause diagnostics, zero-data-loss OS/disk migrations, and VM-first testing
 - Reach me at **[sahil@sahilbhandari.uk](mailto:sahil@sahilbhandari.uk)**
 
