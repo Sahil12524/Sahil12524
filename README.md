@@ -61,7 +61,7 @@ I also bring a low-level **C++ / x86-64 Assembly (NASM) / x64dbg** debugging min
 ### Also Elsewhere
 
 - **Tutorials:** [YouTube @Sahil_Bhandari](https://www.youtube.com/@Sahil_Bhandari) — x64dbg reverse engineering, x86-64 NASM, and Packet Tracer routing
-- **Gaming / Community:** [Steam Profile](https://steamcommunity.com/id/Sahil_Bhandari/) · [Steam Curator](https://store.steampowered.com/curator/45285108/)
+- **Social / Gaming:** [Instagram](https://www.instagram.com/___sahil_bhandari___/) · [Steam Profile](https://steamcommunity.com/id/Sahil_Bhandari/) · [Steam Curator](https://store.steampowered.com/curator/45285108/)
 - **Support Open-Source & Mods:** [Razorpay](https://razorpay.me/@Sahil12524)
 
 <sub>Full portfolio & live metrics at <a href="https://sahilbhandari.uk/">https://sahilbhandari.uk/</a></sub>
